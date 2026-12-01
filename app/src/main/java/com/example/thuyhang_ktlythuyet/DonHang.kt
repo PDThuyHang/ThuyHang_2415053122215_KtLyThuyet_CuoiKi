@@ -14,7 +14,7 @@ fun String.vietTatTen_2215(): String{
     return this.trim()
         .split(Regex("\\s+"))
         .filter { it.isEmpty() }
-        .joinToString({ " " } {it.first().uppercaseChar().toString()})
+        .joinToString({ " " } )
 }
 object QuyTacDon_2215{
     fun toMaDon_2215(soThuTu: Int) : String{
